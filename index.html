@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía de Cómputo en la Nube</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .pyramid-level {
+            clip-path: polygon(10% 0, 90% 0, 100% 100%, 0% 100%);
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+            margin-bottom: -1px;
+        }
+        .pyramid-top { clip-path: polygon(30% 0, 70% 0, 90% 100%, 10% 100%); }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-[#003F5C] uppercase tracking-wider">Cómputo en la Nube</h1>
+            <p class="text-lg md:text-xl text-[#444E86] mt-2 max-w-3xl mx-auto">Una guía visual indispensable y ampliada para estudiantes de TIC sobre la tecnología que impulsa el mundo digital.</p>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+
+            <div class="md:col-span-2 lg:col-span-3 bg-white rounded-lg shadow-lg p-6 flex flex-col md:flex-row items-center justify-between text-center md:text-left">
+                <div>
+                    <h2 class="text-2xl font-bold text-[#003F5C]">Definición y Escala Global</h2>
+                    <p class="mt-2 text-gray-600 max-w-2xl">El Cloud Computing es la entrega de servicios informáticos (servidores, almacenamiento, software, bases de datos) a través de Internet ("la nube") bajo un modelo de pago por uso. Permite a las empresas enfocarse en la innovación en lugar de la gestión de hardware, lo que ha impulsado un crecimiento explosivo.</p>
+                </div>
+                <div class="mt-4 md:mt-0 md:ml-6">
+                    <p class="text-5xl md:text-7xl font-black text-[#FF6E54]">>$1T</p>
+                    <p class="font-semibold text-[#DD5182]">Mercado Global Proyectado para 2028</p>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-3 bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#003F5C] text-center mb-6">Las 5 Características Esenciales (NIST)</h2>
+                <p class="text-center text-gray-600 mb-6 max-w-4xl mx-auto">Estas características, definidas por el NIST, son las propiedades mínimas que debe cumplir cualquier servicio para ser clasificado como Cómputo en la Nube. Comprenderlas es clave para la arquitectura de sistemas.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 text-center">
+                    <div class="bg-gray-50 p-4 rounded-lg border-t-4 border-[#003F5C]">
+                        <span class="text-4xl">⚙️</span>
+                        <h3 class="font-bold mt-2">Autoservicio Bajo Demanda</h3>
+                        <p class="text-sm text-gray-600">El usuario puede provisionar recursos sin interacción humana con el proveedor. Esto garantiza la **agilidad** en el despliegue.</p>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg border-t-4 border-[#444E86]">
+                        <span class="text-4xl">🌐</span>
+                        <h3 class="font-bold mt-2">Acceso Amplio a la Red</h3>
+                        <p class="text-sm text-gray-600">Los servicios están disponibles a través de mecanismos estándar y pueden ser accedidos por múltiples plataformas (laptops, móviles).</p>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg border-t-4 border-[#955196]">
+                        <span class="text-4xl">📦</span>
+                        <h3 class="font-bold mt-2">Agrupación de Recursos</h3>
+                        <p class="text-sm text-gray-600">Los recursos físicos son compartidos por múltiples clientes (*multi-tenancy*). Los recursos se asignan y reasignan dinámicamente según la necesidad.</p>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg border-t-4 border-[#DD5182]">
+                        <span class="text-4xl">⚡</span>
+                        <h3 class="font-bold mt-2">Rápida Elasticidad</h3>
+                        <p class="text-sm text-gray-600">La capacidad de escalar recursos (subir o bajar) de forma rápida y elástica para ajustarse a picos de demanda.</p>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg border-t-4 border-[#FF6E54]">
+                        <span class="text-4xl">📊</span>
+                        <h3 class="font-bold mt-2">Servicio Medido</h3>
+                        <p class="text-sm text-gray-600">El uso de recursos se mide y el cliente paga solo por lo consumido (modelo de pago por uso / OPEX).</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:col-span-2 bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#003F5C] text-center mb-4">Modelos de Servicio: La Jerarquía de la Nube</h2>
+                <p class="text-center text-gray-600 mb-6">Esta jerarquía define la cantidad de gestión que el proveedor transfiere al cliente. Cuanto más alto, menos control y más abstracción.</p>
+                <div class="w-full max-w-lg mx-auto flex flex-col items-center">
+                    <div class="pyramid-level pyramid-top w-2/3 text-center text-white bg-[#DD5182]">
+                        <h3 class="font-bold text-xl">SaaS</h3>
+                        <p class="text-sm">(Software as a Service)</p>
+                    </div>
+                    <div class="pyramid-level w-5/6 text-center text-white bg-[#955196]">
+                        <h3 class="font-bold text-xl">PaaS</h3>
+                        <p class="text-sm">(Platform as a Service)</p>
+                    </div>
+                    <div class="pyramid-level w-full text-center text-white bg-[#444E86]">
+                        <h3 class="font-bold text-xl">IaaS</h3>
+                        <p class="text-sm">(Infrastructure as a Service)</p>
+                    </div>
+                </div>
+                
+                <div class="mt-8 space-y-4">
+                    <div class="p-3 bg-gray-50 rounded-lg border-l-4 border-[#444E86]">
+                        <h4 class="font-semibold text-[#444E86]">IaaS: La Base</h4>
+                        <p class="text-sm text-gray-600">Provee acceso a la infraestructura básica (VMs, redes, almacenamiento). El usuario gestiona el Sistema Operativo, las aplicaciones y el *runtime*. Es como alquilar **servidores sin sistema operativo**.</p>
+                    </div>
+                    <div class="p-3 bg-gray-50 rounded-lg border-l-4 border-[#955196]">
+                        <h4 class="font-semibold text-[#955196]">PaaS: El Entorno</h4>
+                        <p class="text-sm text-gray-600">Ofrece una plataforma lista para desarrollar y desplegar. El proveedor gestiona el SO y el *middleware*. El usuario solo se enfoca en el **código de la aplicación**.</p>
+                    </div>
+                    <div class="p-3 bg-gray-50 rounded-lg border-l-4 border-[#DD5182]">
+                        <h4 class="font-semibold text-[#DD5182]">SaaS: La Solución Final</h4>
+                        <p class="text-sm text-gray-600">El software está listo para usarse vía navegador. El proveedor gestiona toda la pila, incluida la aplicación y los datos. El usuario solo se encarga de la **utilización**.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#003F5C] text-center mb-6">Cuota de Mercado Global (Hyperscalers)</h2>
+                <p class="text-center text-gray-600 mb-4">El mercado de infraestructura en la nube está dominado por los tres principales proveedores, conocidos como "hyperscalers", que controlan la mayor parte del gasto en IaaS y PaaS.</p>
+                <div class="chart-container h-64 md:h-auto">
+                    <canvas id="marketShareChart"></canvas>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-3 bg-white rounded-lg shadow-lg p-6">
+                 <h2 class="text-2xl font-bold text-[#003F5C] text-center mb-6">Modelos de Despliegue: ¿Dónde Residen los Recursos?</h2>
+                 <p class="text-center text-gray-600 mb-6 max-w-4xl mx-auto">La elección del modelo define la propiedad, el control y la forma en que se comparten los recursos de infraestructura.</p>
+                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                     <div class="p-4 bg-gray-50 rounded-lg border-t-4 border-[#003F5C]">
+                         <h3 class="font-bold text-lg text-[#003F5C]">🌍 Nube Pública</h3>
+                         <p class="text-sm font-semibold mt-1">Compartida y Abierta</p>
+                         <p class="text-xs text-gray-600 mt-2">Operada por un proveedor externo. Recursos compartidos (*multi-tenancy*). Ofrece máxima **escalabilidad** y eficiencia de **costos**.</p>
+                     </div>
+                     <div class="p-4 bg-gray-50 rounded-lg border-t-4 border-[#955196]">
+                         <h3 class="font-bold text-lg text-[#955196]">🏢 Nube Privada</h3>
+                         <p class="text-sm font-semibold mt-1">Exclusiva para una Organización</p>
+                         <p class="text-xs text-gray-600 mt-2">La infraestructura es dedicada. Ofrece el máximo **control**, **seguridad** y cumplimiento normativo, pero a mayor costo inicial.</p>
+                     </div>
+                     <div class="p-4 bg-gray-50 rounded-lg border-t-4 border-[#DD5182]">
+                         <h3 class="font-bold text-lg text-[#DD5182]">🔗 Nube Híbrida</h3>
+                         <p class="text-sm font-semibold mt-1">Pública + Privada Conectadas</p>
+                         <p class="text-xs text-gray-600 mt-2">Combina ambas, permitiendo que las aplicaciones muevan datos entre ellas (*cloud bursting*). Ideal para **flexibilidad** y datos sensibles.</p>
+                     </div>
+                     <div class="p-4 bg-gray-50 rounded-lg border-t-4 border-[#FF6E54]">
+                         <h3 class="font-bold text-lg text-[#FF6E54]">☁️ Multi-Nube</h3>
+                         <p class="text-sm font-semibold mt-1">Múltiples Proveedores Públicos</p>
+                         <p class="text-xs text-gray-600 mt-2">Uso de servicios de dos o más *hyperscalers* (ej. AWS y Azure). Estrategia para **evitar la dependencia** (*vendor lock-in*).</p>
+                     </div>
+                 </div>
+            </div>
+            
+            <div class="md:col-span-2 bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#003F5C] text-center mb-6">Ventajas Clave y Prioridad Empresarial</h2>
+                <p class="text-center text-gray-600 mb-4">Las principales motivaciones para la migración a la nube reflejan la necesidad de **velocidad** y **eficiencia económica**. La escalabilidad es considerada el mayor beneficio técnico.</p>
+                <div class="chart-container">
+                     <canvas id="advantagesChart"></canvas>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#003F5C] text-center mb-6">Desafíos y Consideraciones</h2>
+                 <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <span class="text-red-500 mr-3 text-2xl">⚠️</span>
+                        <div>
+                            <h4 class="font-bold">Seguridad y Gobernanza</h4>
+                            <p class="text-sm text-gray-600">La principal preocupación. Requiere auditorías constantes y cumplimiento del modelo de responsabilidad compartida.</p>
+                        </div>
+                    </li>
+                     <li class="flex items-start">
+                        <span class="text-yellow-500 mr-3 text-2xl">⚠️</span>
+                        <div>
+                            <h4 class="font-bold">Dependencia del Proveedor (Lock-in)</h4>
+                            <p class="text-sm text-gray-600">Dificultad técnica y legal para migrar entre proveedores debido a servicios y APIs propietarios. La Multi-Nube es una mitigación.</p>
+                        </div>
+                    </li>
+                     <li class="flex items-start">
+                        <span class="text-blue-500 mr-3 text-2xl">⚠️</span>
+                        <div>
+                            <h4 class="font-bold">Gestión de Costos (FinOps)</h4>
+                            <p class="text-sm text-gray-600">Aunque el modelo es PPU, la falta de optimización y monitorización puede llevar a costos superiores a los esperados.</p>
+                        </div>
+                    </li>
+                     <li class="flex items-start">
+                        <span class="text-green-500 mr-3 text-2xl">⚠️</span>
+                        <div>
+                            <h4 class="font-bold">Competencia y Habilidades</h4>
+                            <p class="text-sm text-gray-600">La demanda de ingenieros con habilidades específicas en arquitectura de nube (DevOps, SRE) es crítica en el mercado laboral.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="md:col-span-2 lg:col-span-3 bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#003F5C] text-center mb-6">Seguridad: El Modelo de Responsabilidad Compartida</h2>
+                <p class="text-center text-gray-600 mb-6 max-w-4xl mx-auto">Este modelo es fundamental: el **Proveedor** se encarga de la seguridad *DE* la nube (infraestructura), mientras que el **Cliente** se encarga de la seguridad *EN* la nube (datos, acceso, configuración de SO, aplicaciones).</p>
+                <div class="overflow-x-auto">
+                    <table class="w-full min-w-max text-sm text-center">
+                        <thead>
+                            <tr class="border-b">
+                                <th class="p-2 font-semibold">Capa de Servicio</th>
+                                <th class="p-2 font-semibold bg-[#444E86] text-white rounded-t-lg">IaaS</th>
+                                <th class="p-2 font-semibold bg-[#955196] text-white rounded-t-lg">PaaS</th>
+                                <th class="p-2 font-semibold bg-[#DD5182] text-white rounded-t-lg">SaaS</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b"><td class="p-2 font-medium">Aplicaciones</td><td class="p-2 bg-red-100 font-semibold">CLIENTE</td><td class="p-2 bg-red-100 font-semibold">CLIENTE</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td></tr>
+                            <tr class="border-b"><td class="p-2 font-medium">Datos y Cifrado</td><td class="p-2 bg-red-100 font-semibold">CLIENTE</td><td class="p-2 bg-red-100 font-semibold">CLIENTE</td><td class="p-2 bg-red-100 font-semibold">CLIENTE</td></tr>
+                            <tr class="border-b"><td class="p-2 font-medium">Runtime y Middleware</td><td class="p-2 bg-red-100 font-semibold">CLIENTE</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td></tr>
+                            <tr class="border-b"><td class="p-2 font-medium">Sistema Operativo (SO)</td><td class="p-2 bg-red-100 font-semibold">CLIENTE</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td></tr>
+                            <tr class="border-b"><td class="p-2 font-medium">Virtualización</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td></tr>
+                            <tr class="border-b"><td class="p-2 font-medium">Servidores y Almacenamiento Físico</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td></tr>
+                            <tr><td class="p-2 font-medium">Redes Físicas y Data Center</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td><td class="p-2 bg-green-100 font-semibold">PROVEEDOR</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                 <div class="flex justify-center items-center mt-4 text-sm">
+                    <div class="flex items-center mr-4"><span class="w-4 h-4 bg-red-100 rounded-full mr-2 border border-red-300"></span> Responsabilidad del Cliente</div>
+                    <div class="flex items-center"><span class="w-4 h-4 bg-green-100 rounded-full mr-2 border border-green-300"></span> Responsabilidad del Proveedor</div>
+                </div>
+            </div>
+
+        </main>
+        
+        <footer class="text-center mt-12 text-gray-500 text-sm">
+            <p>&copy; 2025 Infografía de Cómputo en la Nube. Material educativo para TIC.</p>
+        </footer>
+    </div>
+
+<script>
+    function wrapLabel(str, maxWidth) {
+        if (str.length <= maxWidth) {
+            return str;
+        }
+        const words = str.split(' ');
+        let lines = [];
+        let currentLine = '';
+        for (const word of words) {
+            if ((currentLine + word).length > maxWidth) {
+                lines.push(currentLine.trim());
+                currentLine = '';
+            }
+            currentLine += word + ' ';
+        }
+        lines.push(currentLine.trim());
+        return lines.filter(line => line.length > 0);
+    }
+
+    const tooltipTitleCallback = function(tooltipItems) {
+        const item = tooltipItems[0];
+        let label = item.chart.data.labels[item.dataIndex];
+        if (Array.isArray(label)) {
+            return label.join(' ');
+        } else {
+            return label;
+        }
+    };
+
+    const brilliantBluesPalette = ['#003F5C', '#444E86', '#955196', '#DD5182', '#FF6E54', '#FFA600'];
+
+    const marketShareCtx = document.getElementById('marketShareChart').getContext('2d');
+    const marketShareChart = new Chart(marketShareCtx, {
+        type: 'doughnut',
+        data: {
+            labels: ['Amazon Web Services (AWS)', 'Microsoft Azure', 'Google Cloud (GCP)', 'Otros Proveedores'].map(label => wrapLabel(label, 16)),
+            datasets: [{
+                label: 'Cuota de Mercado',
+                data: [31, 25, 11, 33],
+                backgroundColor: [brilliantBluesPalette[0], brilliantBluesPalette[1], brilliantBluesPalette[2], '#C0C0C0'],
+                borderColor: '#ffffff',
+                borderWidth: 2,
+                hoverOffset: 4
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    position: 'bottom',
+                    labels: {
+                        padding: 15,
+                        font: { size: 12 }
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            }
+        }
+    });
+
+    const advantagesData = {
+        labels: ['Rápida Elasticidad / Escalabilidad', 'Reducción de Costos Operacionales (OPEX)', 'Mayor Agilidad y Velocidad de Despliegue', 'Resiliencia y Recuperación ante Desastres', 'Seguridad Avanzada Centralizada'].map(label => wrapLabel(label, 16)),
+        datasets: [{
+            label: 'Nivel de Importancia (%)',
+            data: [95, 85, 90, 80, 75],
+            backgroundColor: brilliantBluesPalette.slice(0, 5),
+            borderColor: brilliantBluesPalette.slice(0, 5).map(c => c + 'AA'),
+            borderWidth: 1,
+        }]
+    };
+    const advantagesCtx = document.getElementById('advantagesChart').getContext('2d');
+    const advantagesChart = new Chart(advantagesCtx, {
+        type: 'bar',
+        data: advantagesData,
+        options: {
+            indexAxis: 'y',
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    display: false
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            },
+            scales: {
+                x: {
+                    beginAtZero: true,
+                    max: 100,
+                    grid: {
+                        display: false
+                    },
+                    ticks: {
+                        callback: function(value) {
+                            return value + '%'
+                        }
+                    }
+                },
+                y: {
+                    grid: {
+                        display: false
+                    }
+                }
+            }
+        }
+    });
+</script>
+
+</body>
+</html>
